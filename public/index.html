@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda en línea</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>⚡ NEON//STORE</h1>
+    <div id="sesion" hidden>
+      <span id="quien"></span>
+      <button id="btnSalir" class="sec">Salir</button>
+    </div>
+  </header>
+
+  <div id="aviso" hidden></div>
+
+  <section id="vistaLogin" class="login" hidden>
+    <h2>Iniciar sesión</h2>
+    <input id="email" type="email" placeholder="Correo">
+    <input id="password" type="password" placeholder="Contraseña">
+    <button id="btnEntrar">Entrar</button>
+  </section>
+
+  <main id="vistaApp" hidden>
+    <nav>
+      <button data-vista="catalogo">Catálogo</button>
+      <button data-vista="carrito">Carrito</button>
+      <button data-vista="ordenes">Mis órdenes</button>
+      <button data-vista="admin" id="tabAdmin" hidden>Administración</button>
+    </nav>
+    <section id="contenido"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+  <script src="app.js"></script>
+</body>
+</html>
